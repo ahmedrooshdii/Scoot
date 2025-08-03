@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="dark" />
+    <link
+      rel="shortcut icon"
+      href="assets/favicon-32x32.png"
+      type="image/png"
+    />
+    <title>Scoot</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/gh/rick-liruixin/body-scroll-lock-upgrade@v1.1.0/lib/index.umd.js"></script>
+    <script src="script.js" async></script>
+  </head>
+  <body>
+    <header class="topnav">
+      <img src="assets/logo.svg" alt="Scoot Home" />
+      <nav class="nav">
+        <span id="nav-label" hidden>Navigation</span>
+        <button
+          id="btnOpen"
+          class="topnav__open"
+          aria-expanded="false"
+          aria-labelledby="nav-label"
+        >
+          <img src="assets/icons/hamburger.svg" alt="" />
+        </button>
+        <div class="topnav__menu" role="dialog" aria-labelledby="nav-label">
+          <button class="topnav__close" id="btnClose" aria-label="Close">
+            <img src="assets/icons/close.svg" alt="" />
+          </button>
+          <ul class="topnav__links">
+            <li class="topnav__item">
+              <a href="" class="topnav__link">About</a>
+            </li>
+            <li class="topnav__item">
+              <a href="" class="topnav__link">Location</a>
+            </li>
+            <li class="topnav__item">
+              <a href="" class="topnav__link">Careers</a>
+            </li>
+            <li class="topnav__item">
+              <a href="" class="topnav__link btn">Get Scootin</a>
+            </li>
+          </ul>
+        </div>
+      </nav>
+      <nav class="nav">
+        <ul>
+          <li><a href=""></a></li>
+          <li><a href=""></a></li>
+          <li><a href=""></a></li>
+          <li><a href="" class="btn"></a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>Scooter sharing made simple</h1>
+        <p>
+          Scoot takes the hassle out of urban mobility. Our bikes are placed in
+          convenient locations in each of our cities. Use our app to locate the
+          nearest bike, unlock it with a tap, and you’re away!
+        </p>
+        <a href="" class="btn">Get Scootin</a>
+      </section>
+
+      <section class="features">
+        <h2 class="visually-hidden">Features</h2>
+
+        <div class="features-sm">
+          <div class="feature-sm">
+            <img src="assets/icons/locate.svg" alt="" />
+            <h3>Locate with app</h3>
+            <p>
+              Use the app to find the nearest scooter to you. We are
+              continuously placing scooters in the areas with most demand, so
+              one should never be too far away.
+            </p>
+          </div>
+          <div class="feature-sm">
+            <img src="assets/icons/scooter.svg" alt="" />
+            <h3>Pick your scooter</h3>
+            <p>
+              We show the most important info for the scooters closest to you.
+              So you know how much charge they have left and can see roughly how
+              much it will cost.
+            </p>
+          </div>
+          <div class="feature-sm">
+            <img src="assets/icons/ride.svg" alt="" />
+            <h3>Enjoy the ride</h3>
+            <p>
+              Scan the QR code and the bike will unlock. Retract the cable lock,
+              put on a helmet, and you’re off! Always lock bikes away from
+              walkways and accessibility ramps.
+            </p>
+          </div>
+        </div>
+
+        <div class="features-lg">
+          <div class="feateur-lg">
+            <img
+              src="assets/images/telemetry.jpg"
+              alt="Woman holding a phone."
+            />
+            <h3>Easy to use riding telemetry</h3>
+            <p>
+              The Scoot app is available with riding telemetry. This means it
+              can show you your average speed, how long you've been using the
+              scooter, your traveling distance, and many more things all in an
+              easy to use app.
+            </p>
+            <a href="" class="btn">Learn More</a>
+          </div>
+          <div class="feateur-lg">
+            <img
+              src="assets/images/near-you.jpg"
+              alt="Woman holding a phone."
+            />
+            <h3>Coming to a city near you</h3>
+            <p>
+              Scoot is available in 4 major cities so far. We’re expanding
+              rapidly, so be sure to let us know if you want to see us in your
+              hometown. We’re aiming to let our scooters loose on 23 cities over
+              the coming year.
+            </p>
+            <a href="" class="btn">Learn More</a>
+          </div>
+          <div class="feateur-lg">
+            <img
+              src="assets/images/payments.jpg"
+              alt="Woman holding a phone."
+            />
+            <h3>Zero hassle payments</h3>
+            <p>
+              Our payment is as easy as one two three. We accept most credit
+              cards and debit cards. You can also link your PayPal account
+              inside the app. Need to pay later? No worries! You can defer
+              payment for up to a month.
+            </p>
+            <a href="" class="btn">Learn More</a>
+          </div>
+        </div>
+      </section>
+
+      <sectio class="cta">
+        <!-- 
+          Sign up and Scoot off today
+        -->
+      </sectio>
+    </main>
+    <footer>
+      <img src="assets/logo.svg" alt="Scoot Home" />
+      <nav class="nav">
+        <ul>
+          <li><a href="">About</a></li>
+          <li><a href="">Location</a></li>
+          <li><a href="">Careers</a></li>
+          <li><a href="" class="btn">Get Scootin</a></li>
+        </ul>
+        <ul class="social">
+          <li>
+            <a href=""><img src="assets/icons/facebook.svg" alt="" /></a>
+          </li>
+          <li>
+            <a href=""><img src="assets/icons/twitter.svg" alt="" /></a>
+          </li>
+          <li>
+            <a href=""><img src="assets/icons/instagram.svg" alt="" /></a>
+          </li>
+        </ul>
+      </nav>
+    </footer>
+  </body>
+</html>
