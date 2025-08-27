@@ -12,6 +12,7 @@ function openMobileMenu() {
   // topNavMenuContent.removeAttribute('style');
   main.setAttribute('inert', '');
   bodyScrollLockUpgrade.disableBodyScroll(body);
+  btnClose.style.display = 'block';
   btnClose.focus();
 }
 
@@ -21,6 +22,8 @@ function closeMobileMenu() {
   topNavMenu.setAttribute('inert', '');
   main.removeAttribute('inert');
   bodyScrollLockUpgrade.enableBodyScroll(body);
+  btnClose.style.display = 'none';
+
   btnOpen.focus();
 
   // setTimeout(() => {
